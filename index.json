@@ -179,6 +179,28 @@
           "hideInEditor": false
         }
       }
+    },
+    "vrc.ulexite.devkit": {
+      "versions": {
+        "0.1.0": {
+          "name": "vrc.ulexite.devkit",
+          "displayName": "Ulexite Dev Kit",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "Developer kit for Ulexite apps: environment check, new app wizard, samples, pre-submission check and Ulexite Emulator.",
+          "author": {
+            "name": "葛城ひなた",
+            "url": "https://x.com/k_hinata_vrc"
+          },
+          "vpmDependencies": {
+            "vrc.ulexite.tv": ">=0.2.0",
+            "idv.jlchntoz.vvmw": ">=1.8.2 <1.9.0"
+          },
+          "url": "https://github.com/thesilver0913/ulexite-store/releases/download/vrc.ulexite.devkit-0.1.0/vrc.ulexite.devkit-0.1.0.zip",
+          "zipSHA256": "0d2512ed173f5d3e317fc56fac8fae3de53ffda5580483a3868e7ec19902c71e",
+          "hideInEditor": false
+        }
+      }
     }
   }
 }
