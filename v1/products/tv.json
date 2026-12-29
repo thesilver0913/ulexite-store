@@ -50,7 +50,7 @@
     "specs": [
       {
         "key": { "ja": "対応環境", "en": "Devices" },
-        "value": { "ja": "PC・Quest（Android）", "en": "PC and Quest (Android)" }
+        "value": { "ja": "PC（Quest 単機は動作未確認）", "en": "PC (Quest standalone unverified)" }
       },
       {
         "key": { "ja": "操作", "en": "Controls" },
@@ -82,7 +82,7 @@
       },
       {
         "key": { "ja": "価格", "en": "Price" },
-        "value": { "ja": "無料（[利用規約]）", "en": "Free ([terms of use])" }
+        "value": { "ja": "無料（VN3 ライセンス）", "en": "Free (VN3 License)" }
       }
     ],
     "compare": {
